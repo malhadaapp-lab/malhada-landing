@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-12-21",
   "guides": [
     {
       "id": "jp001",
@@ -353,6 +353,150 @@
       "uz": "Bu yil uchun chin dildan rahmat.",
       "title_ru": "Спасибо за год",
       "ru": "Спасибо вам огромное за этот год."
+    },
+    {
+      "id": "jp020",
+      "file": "jp020.m4a",
+      "title": "クリスマスの予定を聞く",
+      "ko": "크리스마스에 뭐 해요?",
+      "ja": "クリスマスは何しますか？",
+      "sec": 2,
+      "date": "2026-12-22",
+      "cat": [
+        "ask"
+      ],
+      "title_mn": "Зул сарын төлөвлөгөө асуух",
+      "mn": "Та Зул сарын баяраар юу хийх вэ?",
+      "title_uz": "Rojdestvo rejasini soʻrash",
+      "uz": "Rojdestvoda nima qilasiz?",
+      "title_ru": "Спросить о планах на Рождество",
+      "ru": "Что будете делать на Рождество?"
+    },
+    {
+      "id": "jp021",
+      "file": "jp021.m4a",
+      "title": "クリスマスのあいさつ",
+      "ko": "메리 크리스마스!",
+      "ja": "メリークリスマス！",
+      "sec": 2,
+      "date": "2026-12-25",
+      "cat": [
+        "greet"
+      ],
+      "title_mn": "Зул сарын мэндчилгээ",
+      "mn": "Зул сарын баярын мэнд хүргэе!",
+      "title_uz": "Rojdestvo tabrigi",
+      "uz": "Rojdestvo bayramingiz muborak!",
+      "title_ru": "Поздравить с Рождеством",
+      "ru": "С Рождеством!"
+    },
+    {
+      "id": "jp022",
+      "file": "jp022.m4a",
+      "title": "料理を出すときのひとこと",
+      "ko": "맛있게 드세요.",
+      "ja": "どうぞ召し上がってください。",
+      "sec": 2,
+      "date": "2026-12-29",
+      "cat": [
+        "care"
+      ],
+      "title_mn": "Хоол тавьж өгөхдөө",
+      "mn": "Сайхан хооллоорой.",
+      "title_uz": "Taom tortganda aytiladigan gap",
+      "uz": "Osh boʻlsin!",
+      "title_ru": "Когда подаёте еду",
+      "ru": "Приятного аппетита!"
+    },
+    {
+      "id": "jp023",
+      "file": "jp023.m4a",
+      "title": "新年のあいさつ",
+      "ko": "새해 복 많이 받으세요.",
+      "ja": "明けましておめでとうございます。",
+      "sec": 2,
+      "date": "2027-01-01",
+      "cat": [
+        "greet"
+      ],
+      "title_mn": "Шинэ жилийн мэндчилгээ",
+      "mn": "Шинэ оны мэнд хүргэе!",
+      "title_uz": "Yangi yil tabrigi",
+      "uz": "Yangi yilingiz muborak boʻlsin!",
+      "title_ru": "Поздравить с Новым годом",
+      "ru": "С Новым годом!"
+    },
+    {
+      "id": "jp024",
+      "file": "jp024.m4a",
+      "title": "トイレの場所を聞く",
+      "ko": "화장실이 어디예요?",
+      "ja": "トイレはどこですか？",
+      "sec": 2,
+      "date": "2027-01-05",
+      "cat": [
+        "ask"
+      ],
+      "title_mn": "Ариун цэврийн өрөө асуух",
+      "mn": "Ариун цэврийн өрөө хаана байдаг вэ?",
+      "title_uz": "Hojatxonani soʻrash",
+      "uz": "Hojatxona qayerda?",
+      "title_ru": "Спросить, где туалет",
+      "ru": "Где здесь туалет?"
+    },
+    {
+      "id": "jp025",
+      "file": "jp025.m4a",
+      "title": "やり方を聞く",
+      "ko": "이거 어떻게 해요?",
+      "ja": "これ、どうやるんですか？",
+      "sec": 2,
+      "date": "2027-01-08",
+      "cat": [
+        "ask"
+      ],
+      "title_mn": "Хэрхэн хийхийг асуух",
+      "mn": "Үүнийг яаж хийдэг вэ?",
+      "title_uz": "Qanday qilishni soʻrash",
+      "uz": "Bu qanday qilinadi?",
+      "title_ru": "Спросить, как это сделать",
+      "ru": "Как это сделать?"
+    },
+    {
+      "id": "jp026",
+      "file": "jp026.m4a",
+      "title": "急がなくていいと伝える",
+      "ko": "천천히 해도 돼요.",
+      "ja": "ゆっくりで大丈夫ですよ。",
+      "sec": 2,
+      "date": "2027-01-12",
+      "cat": [
+        "care"
+      ],
+      "title_mn": "Яарах хэрэггүй гэж хэлэх",
+      "mn": "Аажуухан хийж болно шүү.",
+      "title_uz": "Shoshilmaslikni aytish",
+      "uz": "Shoshilmasangiz ham boʻladi.",
+      "title_ru": "Сказать, что можно не спешить",
+      "ru": "Не торопитесь."
+    },
+    {
+      "id": "jp027",
+      "file": "jp027.m4a",
+      "title": "一緒に行こうと誘う",
+      "ko": "같이 가요!",
+      "ja": "一緒に行きましょう！",
+      "sec": 2,
+      "date": "2027-01-15",
+      "cat": [
+        "request"
+      ],
+      "title_mn": "Хамт явахыг урих",
+      "mn": "Хамт явъя!",
+      "title_uz": "Birga borishga taklif qilish",
+      "uz": "Birga boraylik!",
+      "title_ru": "Пригласить пойти вместе",
+      "ru": "Пойдёмте вместе!"
     }
   ]
 }
